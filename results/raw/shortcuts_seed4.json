@@ -1,0 +1,108 @@
+{
+ "args": {
+  "seed": 4,
+  "epochs": 12,
+  "train_size": 20000,
+  "match_rate": 0.95,
+  "strengths": [
+   0.1,
+   0.3,
+   0.5,
+   1.0
+  ],
+  "threads": 1,
+  "out": "results/raw"
+ },
+ "results": {
+  "standard": {
+   "validation": 72.10000157356262,
+   "usual_background": 99.58000183105469,
+   "changed_background": 69.9899971485138,
+   "changed_follows_background": 22.579999268054962,
+   "empty_follows_background": 60.50000190734863,
+   "usual_background_pgd": 93.23999881744385,
+   "opponent_accuracy": null
+  },
+  "attacked data": {
+   "validation": 51.179999113082886,
+   "usual_background": 99.86000061035156,
+   "changed_background": 46.799999475479126,
+   "changed_follows_background": 46.77000045776367,
+   "empty_follows_background": 100.0,
+   "usual_background_pgd": 99.36000108718872,
+   "opponent_accuracy": null
+  },
+  "opponent, varied backgrounds, 0.1": {
+   "validation": 84.79999899864197,
+   "usual_background": 98.86000156402588,
+   "changed_background": 83.98000001907349,
+   "changed_follows_background": 8.370000123977661,
+   "empty_follows_background": 45.500001311302185,
+   "usual_background_pgd": 78.21000218391418,
+   "opponent_accuracy": 26.53125
+  },
+  "opponent, varied backgrounds, 0.3": {
+   "validation": 86.73999905586243,
+   "usual_background": 98.4000027179718,
+   "changed_background": 86.18999719619751,
+   "changed_follows_background": 6.0600001364946365,
+   "empty_follows_background": 75.09999871253967,
+   "usual_background_pgd": 72.00000286102295,
+   "opponent_accuracy": 17.546875
+  },
+  "opponent, varied backgrounds, 0.5": {
+   "validation": 84.53999757766724,
+   "usual_background": 98.7600028514862,
+   "changed_background": 83.52000117301941,
+   "changed_follows_background": 8.309999853372574,
+   "empty_follows_background": 60.00000238418579,
+   "usual_background_pgd": 75.08000135421753,
+   "opponent_accuracy": 16.0625
+  },
+  "opponent, varied backgrounds, 1.0": {
+   "validation": 11.060000211000443,
+   "usual_background": 11.349999904632568,
+   "changed_background": 11.349999904632568,
+   "changed_follows_background": 9.510000050067902,
+   "empty_follows_background": 10.000000149011612,
+   "usual_background_pgd": 11.349999904632568,
+   "opponent_accuracy": 9.859375
+  },
+  "opponent, biased backgrounds, 0.1": {
+   "validation": 74.23999905586243,
+   "usual_background": 99.48999881744385,
+   "changed_background": 72.39999771118164,
+   "changed_follows_background": 19.439999759197235,
+   "empty_follows_background": 55.299997329711914,
+   "usual_background_pgd": 91.08999967575073,
+   "opponent_accuracy": 99.28125
+  },
+  "opponent, biased backgrounds, 0.3": {
+   "validation": 82.81999826431274,
+   "usual_background": 98.68000149726868,
+   "changed_background": 80.50000071525574,
+   "changed_follows_background": 10.499999672174454,
+   "empty_follows_background": 49.799999594688416,
+   "usual_background_pgd": 78.53000164031982,
+   "opponent_accuracy": 95.015625
+  },
+  "opponent, biased backgrounds, 0.5": {
+   "validation": 86.76000237464905,
+   "usual_background": 96.8999981880188,
+   "changed_background": 86.55999898910522,
+   "changed_follows_background": 4.549999907612801,
+   "empty_follows_background": 43.09999942779541,
+   "usual_background_pgd": 54.15999889373779,
+   "opponent_accuracy": 91.15625
+  },
+  "opponent, biased backgrounds, 1.0": {
+   "validation": 9.97999981045723,
+   "usual_background": 9.799999743700027,
+   "changed_background": 9.799999743700027,
+   "changed_follows_background": 10.080000013113022,
+   "empty_follows_background": 10.000000149011612,
+   "usual_background_pgd": 9.799999743700027,
+   "opponent_accuracy": 10.390625
+  }
+ }
+}
